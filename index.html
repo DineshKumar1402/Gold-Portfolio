@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DK Portfolio</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/terminal.css">
+  <link rel="stylesheet" href="/skills.css">
+  <link rel="stylesheet" href="/contact.css">
+  <link rel="stylesheet" href="/experience.css">
+
+  <meta name="description" content="DK Portfolio." />
+</head>
+<body class="has-transition">
+
+  <!-- Sticky Navbar -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <span class="brand-bubble">DK</span> DINESH KUMAR R
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="btn btn-cta ms-lg-3" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO / HOME with Parallax -->
+  <header id="home" class="hero d-flex align-items-center" data-parallax>
+    <div class="container text-center">
+      <div class="row align-items-center">
+        <div class="col-lg-12">
+          <h1 class="display-5 hero-title slide-in">Hi, I'm <span class="text-gold">Dinesh Kumar R</span></h1>
+          <p class="lead hero-sub slide-in delay-1 mx-auto">I am a Java Full Stack Developer and Data Analyst. I specialize in building robust web applications,Enterprise applications and data-driven solutions while pursuing my B.Tech in CSBS.</p>
+          <div class="mt-4">
+            <a href="#projects" class="btn btn-primary btn-lg me-2">See Projects</a>
+            <a href="#contact" class="btn btn-outline-light btn-lg">Connect with me</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- parallax layers (using gradients and circles) -->
+    <div class="parallax-layer layer-back"></div>
+    <div class="parallax-layer layer-mid"></div>
+    <div class="parallax-layer layer-front"></div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="section section-about">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <h2 class="section-title slide-in">About Me</h2>
+          <p class="lead fade-in">As a passionate and self-driven B.Tech CSBS student, I possess strong skills in HTML, CSS, JavaScript, Bootstrap, Java, MySQL, and Power BI. I aim to leverage my hands-on experience in developing over multiple responsive websites and Enterprise applications to gain real-world exposure and contribute effectively to dynamic software development projects. I am actively seeking internship or project opportunities to enhance my full-stack capabilities, collaborate in a professional environment, and build scalable, user-friendly web applications.</p>
+          <ul class="list-unstyled text-muted mt-3 delay-1">
+            <li><strong>Location:</strong> Tambaram, Chennai</li>
+            <li><strong>Available:</strong> Open to work / freelancing</li>
+            <li><strong>Email:</strong> dineshkumar.r1402@gmail.com</li>
+          </ul>
+          <a href="#contact" class="btn btn-cta mt-3">Get in touch</a>
+        </div>
+        <div class="col-lg-6">
+          <div class="terminal-window fade-in delay-2">
+            <div class="terminal-header">
+              <div class="terminal-buttons">
+                <span class="terminal-button red"></span>
+                <span class="terminal-button yellow"></span>
+                <span class="terminal-button green"></span>
+              </div>
+              <div class="terminal-title">@dinesh-kumar ~</div>
+            </div>
+            <div class="terminal-body">
+              <div class="terminal-command">
+                <span class="terminal-prompt➜">➜</span> <span class="text-info">whoami</span>
+              </div>
+              <div class="terminal-output">
+                Name: Dinesh Kumar R<br>
+                Role: Java Full Stack Developer | Data Analyst<br>
+                Status: Open to Work
+              </div>
+
+              <div class="terminal-command">
+                <span class="terminal-prompt➜">➜</span> <span class="text-info">ls skills/</span>
+              </div>
+              <div class="terminal-output">
+                Java.java  JavaScript.js  MySQL.sql  Bootstrap.css  HTML.html  CSS.css  PowerBI.pbix
+              </div>
+
+              <div class="terminal-command">
+                <span class="terminal-prompt➜">➜</span> <span class="text-info">cat mission.txt</span>
+              </div>
+              <div class="terminal-output">
+                "Building scalable web apps & solving real-world problems with code."
+              </div>
+
+              <div class="terminal-command">
+                <span class="terminal-prompt➜">➜</span> <span class="terminal-cursor"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-skills">
+    <div class="container">
+      <h2 class="section-title slide-in">Technical Skills</h2>
+      <p class="fade-in">My technical toolkit & proficiency.</p>
+
+      <div class="row g-4 mt-2">
+        <!-- Frontend Column -->
+        <div class="col-lg-6">
+          <div class="skill-category-box fade-in delay-1">
+            <h4 class="skill-category"><i class="bi bi-window-desktop"></i> Frontend Development</h4>
+            <div class="skills-grid">
+              <div class="skill-item">
+                <i class="bi bi-filetype-html skill-icon"></i>
+                <h5 class="skill-name">HTML5</h5>
+              </div>
+              <div class="skill-item">
+                <i class="bi bi-filetype-css skill-icon"></i>
+                <h5 class="skill-name">CSS3</h5>
+              </div>
+              <div class="skill-item">
+                <i class="bi bi-filetype-js skill-icon"></i>
+                <h5 class="skill-name">JavaScript</h5>
+              </div>
+               <div class="skill-item">
+                <i class="bi bi-bootstrap skill-icon"></i>
+                <h5 class="skill-name">Bootstrap</h5>
+              </div>
+              <div class="skill-item">
+                <i class="bi bi-palette skill-icon"></i>
+                <h5 class="skill-name">UI Design</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Backend & Others Column -->
+        <div class="col-lg-6">
+          <div class="skill-category-box fade-in delay-2">
+            <h4 class="skill-category"><i class="bi bi-hdd-network"></i> Backend & Tools</h4>
+            <div class="skills-grid">
+              <div class="skill-item">
+                <i class="bi bi-filetype-java skill-icon"></i>
+                <h5 class="skill-name">Java</h5>
+              </div>
+              <div class="skill-item">
+                <i class="bi bi-amazon skill-icon"></i>
+                <h5 class="skill-name">AWS</h5>
+              </div>
+              <div class="skill-item">
+                <i class="bi bi-google skill-icon"></i>
+                <h5 class="skill-name">Google Cloud</h5>
+              </div>
+              <div class="skill-item">
+                <i class="bi bi-database skill-icon"></i>
+                <h5 class="skill-name">MySQL</h5>
+              </div>
+              <div class="skill-item">
+                <i class="bi bi-bar-chart-fill skill-icon"></i>
+                <h5 class="skill-name">Power BI</h5>
+              </div>
+               <div class="skill-item">
+                <i class="bi bi-git skill-icon"></i>
+                <h5 class="skill-name">Git</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section-projects">
+    <div class="container">
+      <h2 class="section-title slide-in">Projects</h2>
+      <p class="text-muted fade-in">Recent work showcasing my technical skills.</p>
+
+      <div class="row g-4 mt-2">
+        <!-- Project Card 1 -->
+        <div class="col-md-6 col-lg-4">
+          <article class="project-card fade-in" tabindex="0">
+            <div class="project-media" aria-hidden="true">
+              <i class="bi bi-laptop-fill project-icon"></i>
+            </div>
+            <div class="project-body">
+              <h5 class="project-title">My Portfolio</h5>
+              <p class="project-desc">Responsive personal site showcasing skills and projects. Features smooth animations, mobile optimization, and contact form.</p>
+              <div class="project-tags">
+                <span class="badge">Html</span>
+                <span class="badge">Css/Js</span>
+                <span class="badge">Bootstrap</span>
+              </div>
+
+            </div>
+          </article>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="col-md-6 col-lg-4">
+          <article class="project-card fade-in delay-1" tabindex="0">
+            <div class="project-media">
+              <i class="bi bi-film project-icon"></i>
+            </div>
+            <div class="project-body">
+              <h5 class="project-title">Bookmyshow Clone</h5>
+              <p class="project-desc">Movie ticket booking platform clone with checking showtimes, seat selection UI, and booking confirmation flow.</p>
+              <div class="project-tags">
+                <span class="badge">Html/Css</span>
+                <span class="badge">JS</span>
+                <span class="badge">Bootstrap</span>
+              </div>
+
+            </div>
+          </article>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="col-md-6 col-lg-4">
+          <article class="project-card fade-in delay-2" tabindex="0">
+            <div class="project-media">
+              <i class="bi bi-airplane-fill project-icon"></i>
+            </div>
+            <div class="project-body">
+              <h5 class="project-title">Airline management System</h5>
+              <p class="project-desc">Java Full-Stack application for flight scheduling, passenger management, and ticket booking with REST APIs.</p>
+              <div class="project-tags">
+                <span class="badge">Java</span>
+                <span class="badge">MySQL</span>
+              </div>
+
+            </div>
+          </article>
+        </div>
+
+        <!-- Project Card 4 -->
+        <div class="col-md-6 col-lg-4">
+          <article class="project-card fade-in" tabindex="0">
+            <div class="project-media">
+               <i class="bi bi-credit-card-2-front-fill project-icon"></i>
+            </div>
+            <div class="project-body">
+              <h5 class="project-title">ATM Management System</h5>
+              <p class="project-desc">A comprehensive system for ATM operations including user authentication, cash withdrawal, deposit, and transaction history.</p>
+              <div class="project-tags">
+                <span class="badge">JDBC</span>
+                <span class="badge">Java</span>
+                <span class="badge">MySQL</span>
+              </div>
+
+            </div>
+          </article>
+        </div>
+
+        <!-- Project Card 5 -->
+        <div class="col-md-6 col-lg-4">
+          <article class="project-card fade-in delay-1" tabindex="0">
+            <div class="project-media">
+               <i class="bi bi-building-fill project-icon"></i>
+            </div>
+            <div class="project-body">
+              <h5 class="project-title">Modern ERP System for My College</h5>
+              <p class="project-desc">Efficient ERP solution managing student records, attendance, and exam schedules with a user-friendly interface.</p>
+              <div class="project-tags">
+                <span class="badge">Html/Css/Js</span>
+                <span class="badge">Java</span>
+                <span class="badge">MySQL</span>
+              </div>
+
+            </div>
+          </article>
+        </div>
+
+        <!-- Project Card 6 -->
+        <div class="col-md-6 col-lg-4">
+          <article class="project-card fade-in delay-2" tabindex="0">
+            <div class="project-media">
+               <i class="bi bi-hospital-fill project-icon"></i>
+            </div>
+            <div class="project-body">
+              <h5 class="project-title">Modern Hospital Management System</h5>
+              <p class="project-desc">Digital platform for patient registration, appointment scheduling, and doctor management to streamline hospital workflows.</p>
+              <div class="project-tags">
+                <span class="badge">Html/Css/Js</span>
+                <span class="badge">Java</span>
+                <span class="badge">MySQL</span>
+                <span class="badge">Bootstrap</span>
+              </div>
+
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section section-experience">
+    <div class="container">
+      <h2 class="section-title slide-in">Experience</h2>
+      <p class=" fade-in">Work history & accomplishments.</p>
+
+      <div class="timeline mt-5">
+        
+        <!-- Item 1 -->
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Feb 2025 — Mar 2025</div>
+          <div class="timeline-content">
+            <h5>Web Development Intern</h5>
+            <div class="company-name"><i class="bi bi-building"></i> Codsoft</div>
+            <p>I gained hands-on experience in building responsive websites using HTML, CSS, JavaScript, and Bootstrap. This internship enhanced my technical skills and real-world project exposure.</p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="timeline-item fade-in delay-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Jul 2025 — Aug 2025</div>
+          <div class="timeline-content">
+             <h5>Python Fullstack Intern</h5>
+             <div class="company-name"><i class="bi bi-building"></i> Altruisty Innovations Pvt Ltd</div>
+            <p>I gained hands-on experience in building end-to-end applications using Python fullstack. I learned Flask and Django for backend development.</p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="timeline-item fade-in delay-2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Jan 2026 — Feb 2026</div>
+          <div class="timeline-content">
+            <h5>Java Programming Intern</h5>
+             <div class="company-name"><i class="bi bi-building"></i> Algonive Tech</div>
+            <p>I gained hands-on experience in Java, including Core Java, DSA, JSP, etc. This internship enhanced my technical skills and real-world project exposure.</p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="timeline-item fade-in delay-3">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Jan 2026 — Feb 2026</div>
+          <div class="timeline-content">
+            <h5>Software Development Intern</h5>
+            <div class="company-name"><i class="bi bi-building"></i> SkillCraft Technology</div>
+            <p>I gained hands-on experience in Frontend and backend using Java, connecting to a MySQL database. This internship enhanced my technical skills and real-world project exposure.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-contact">
+    <div class="container">
+      <h2 class="section-title slide-in">Contact</h2>
+      <p class="fade-in">Let's start something great. Fill the form or email me directly.</p>
+
+      <div class="row mt-4">
+        <div class="col-lg-6">
+          <form id="contactForm" class="needs-validation fade-in" novalidate>
+            <div class="mb-3">
+              <label for="name" class="form-label">Full name</label>
+              <input type="text" class="form-control" id="name" name="name" required placeholder="Your full name">
+              <div class="invalid-feedback">Please enter your name.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Email address</label>
+              <input type="email" class="form-control" id="email" name="email" required placeholder="you@domain.com">
+              <div class="invalid-feedback">Please enter a valid email.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-control" rows="5" required placeholder="Tell me about your project..."></textarea>
+              <div class="invalid-feedback">Please include a message.</div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg">Send message</button>
+            <div id="formAlert" class="mt-3" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="contact-card-modern fade-in delay-1">
+            <h5 class="contact-card-title">Connect With Me</h5>
+            <div class="contact-list">
+              
+              <!-- Email -->
+              <div class="contact-item">
+                <div class="contact-icon-box">
+                  <i class="bi bi-envelope-fill"></i>
+                </div>
+                <div class="contact-info">
+                  <h6>Email Address</h6>
+                  <a href="mailto:dineshkumar.r1402@gmail.com">dineshkumar.r1402@gmail.com</a>
+                </div>
+              </div>
+
+              <!-- Location -->
+              <div class="contact-item">
+                <div class="contact-icon-box">
+                  <i class="bi bi-geo-alt-fill"></i>
+                </div>
+                <div class="contact-info">
+                  <h6>Location</h6>
+                  <p>Tambaram, Chennai</p>
+                </div>
+              </div>
+
+              <!-- Phone -->
+              <div class="contact-item">
+                <div class="contact-icon-box">
+                  <i class="bi bi-telephone-fill"></i>
+                </div>
+                <div class="contact-info">
+                  <h6>Mobile</h6>
+                  <a href="tel:+919361398119">+91 9361398119</a>
+                </div>
+              </div>
+
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/in/dinesh-kumar-r-1a9a4b291?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="contact-item">
+                <div class="contact-icon-box">
+                  <i class="bi bi-linkedin"></i>
+                </div>
+                <div class="contact-info">
+                  <h6>LinkedIn</h6>
+                  <p>Dinesh Kumar R</p>
+                </div>
+              </a>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer class="footer text-center">
+    <div class="container">
+      <!-- Social Links -->
+      <div class="mb-4 fade-in">
+        <a href="https://www.linkedin.com/in/dinesh-kumar-r-1a9a4b291?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="footer-social-link"><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/DineshKumar1402" target="_blank" class="footer-social-link"><i class="bi bi-github"></i></a>
+        <a href="mailto:dineshkumar.r1402@gmail.com" class="footer-social-link"><i class="bi bi-envelope-fill"></i></a>
+      </div>
+      <!-- Copyright -->
+      <div class="footer-text fade-in delay-1">
+        <small class="">© <span id="year"></span> All Rights Reserved to <span class="footer-gold">Dinesh Kumar R</span>.</small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+/* Terminal Window Component */
+.terminal-window {
+  background: #1e1e1e;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  font-family: "Consolas", "Monaco", "Courier New", monospace;
+  overflow: hidden;
+  border: 1px solid #333;
+}
+
+.terminal-header {
+  background: #2d2d2d;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #333;
+}
+
+.terminal-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.terminal-button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.terminal-button.red {
+  background-color: #ff5f56;
+}
+.terminal-button.yellow {
+  background-color: #ffbd2e;
+}
+.terminal-button.green {
+  background-color: #27c93f;
+}
+
+.terminal-title {
+  margin-left: 20px;
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.terminal-body {
+  padding: 20px;
+  color: #d4d4d4;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.terminal-command {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.terminal-prompt {
+  color: #27c93f;
+  margin-right: 8px;
+}
+
+.terminal-output {
+  margin-bottom: 15px;
+  color: #a9a9a9;
+}
+
+/* Text insertion cursor style */
+.terminal-insertion-cursor {
+  border-right: 2px solid #fff;
+  animation: blink-caret 0.75s step-end infinite;
+}
+
+@keyframes blink-caret {
+  from, to { border-color: transparent; }
+  50% { border-color: #fff; }
+}
+
+.terminal-cursor {
+  display: inline-block;
+  width: 8px;
+  height: 15px;
+  background-color: #fff;
+  animation: blink 1s step-end infinite;
+  vertical-align: middle;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
