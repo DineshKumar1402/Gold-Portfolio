@@ -4,7 +4,7 @@ Welcome to the personal portfolio website of **Dinesh Kumar R**, a Java Full Sta
 
 ## 🚀 Live Demo
 
-_(Insert Live Link Here if available, e.g., GitHub Pages link)_
+https://rdineshkumar.netlify.app/
 
 ## 🛠️ Built With
 
@@ -82,3 +82,4 @@ This project is open-source and available for personal and educational use.
 - **Email:** [dineshkumar.r1402@gmail.com](mailto:dineshkumar.r1402@gmail.com)
 - **LinkedIn:** [Dinesh Kumar R](https://www.linkedin.com/in/dinesh-kumar-r-1a9a4b291)
 - **GitHub:** [DineshKumar1402](https://github.com/DineshKumar1402)
+
